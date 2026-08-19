@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Your shared venv location
+~/venvs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Thonny
+.thonny/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Build
+build/
+dist/
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# ONNX models (optional if large)
+models/*.onnx
+
+# Temporary files
+*.tmp
