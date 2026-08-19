@@ -1,3 +1,19 @@
+GuardianAI-v1
+
+An educational AI application for Raspberry Pi that teaches
+students how intelligent machines
+
+Sense
+↓
+See
+↓
+Understand
+↓
+Think
+↓
+Act
+
+
 Run: source ~/venvs/ai/bin/activate && cd ~/Projects/GuardianAI/GuardianAU_v1/src && python3 main.py
 
 OR
